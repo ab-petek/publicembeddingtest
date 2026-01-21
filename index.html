@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyBoard Loan Iframe Test</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .iframe-container {
+            width: 100%;
+            height: calc(100vh - 100px);
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>ApplyBoard Loan Initiation - Test Iframe</h1>
+    <h2>Everything below this line is loaded in an iframe</h2>
+    <div class="iframe-container">
+        <iframe id="ab-vas-loan-form" src="https://www.applyboard.com/partners/loan/initiate?embedded=true&rp_id=24112" style="border: none;" width="100%"/> 
+    </div>
+</body>
+</html>
